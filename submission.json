@@ -1,0 +1,8 @@
+{
+  "prompt": "An evocative, cinematic close-up of [Your Metaphor], hyper-realistic textures, dramatic chiaroscuro lighting, moody atmosphere, [specific model weights or style tags], --ar 16:9 --v 6.1",
+  "model": "Midjourney v6.1",
+  "dataset_name": "UNESCO Atlas of the World's Languages in Danger",
+  "dataset_url": "https://en.unesco.org/languages-atlas/",
+  "insight": "As a language dies every two weeks, the unique tapestry of human thought is literally unravelling into grey nothingness.",
+  "publish_email": true
+}
